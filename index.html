@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Моя первая страница</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body id="main-list">
+
+<h1>Обо мне</h1>
+<h2> Анастасия Харина </h2>
+<p> Я студент ВГТУ, учусь на первом курсе и изучаю программирование. </p>
+
+<h3>Мои интересы:</h3>
+<ul>
+    <li> Рисование </li>
+    <li> Компьютерные игры </li>
+    <li> Программирование </li>
+</ul>
+
+<img src= "images/my_photo.jpg" alt= "Мое фото" width="200">
+
+<nav>
+    <p><a href="https://www.deepseek.com"
+       target="_blank">Мой любимый сайт</a></p>
+    <p><a href="projects.html">Мои проекты</a></p>
+</nav>
+
+<h3>Связаться со мной:</h3>
+<form action="/send" method="post">
+    <label>Имя: <input type="text" name="username"
+                       required></label><br>
+    <label>Email: <input type="email" name="email"
+                         required></label><br>
+    <textarea name="message" rows="5"
+              placeholder="Ваше сообщение"></textarea>
+    <input type="submit" value="Отправить">
+    <button id ="myBtn" >Нажми меня</button>
+    <button id ="counterBtn" >Счётчик кликов</button>
+</form>
+<script src = "script.js" ></script>
+</body>
+</html>
+
+
+
+	
