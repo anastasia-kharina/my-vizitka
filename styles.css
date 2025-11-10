@@ -1,0 +1,45 @@
+
+
+
+#main-list {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-image: url("images/my-background.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-color: #e3e4f2;
+}
+#projects {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #e3e4f2;
+}
+h1, h2, h3 {color: #39356b; }
+
+p {padding: 5px; }
+
+h1 {text-shadow: 2px 3px 4px rgba(0, 0, 0, 0.4); }
+
+input[type="submit"], #myBtn, #counterBtn, #loadingBth, #sendBth{
+    background-color: #ada7fd;
+    color: black;
+    padding: 10px;
+    border: 2px solid #2c2956;
+    border-radius: 20px;
+}
+
+img {border-radius: 10px; }
+
+input[type="search"] {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px 20px;
+    font-size: 16px;
+    border: 5px solid #ada7fd;
+    border-radius: 25px;
+    outline: none;
+    background-color: #fff;
+}
+
+

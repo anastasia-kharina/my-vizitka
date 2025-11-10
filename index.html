@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Моя первая страница</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<script src="https://unpkg.com/htmx.org@2.0.0"><</script>
+
+<body id="main-list">
+
+<input
+        type="search"
+        name="q"
+        hx-get="/fragments/search-results.html"
+        hx-trigger="keyup changed delay:300ms"
+        hx-target="#results"
+        autocomplete="off"
+        placeholder="Поиск...">
+<div id="results"></div>
+
+
+<h1>Обо мне</h1>
+<h2> Анастасия Харина </h2>
+<p> Я студент ВГТУ, учусь на первом курсе и изучаю программирование. </p>
+
+<h3>Мои интересы:</h3>
+<ul>
+    <li> Рисование </li>
+    <li> Компьютерные игры </li>
+    <li> Программирование </li>
+</ul>
+
+<img src= "images/my_photo.jpg" alt= "Мое фото" width="200">
+<form hx-post="/fragments/new-comment.html"
+      hx-target="#comments"
+      hx-swap="afterbegin">
+    <input name="author" placeholder="Ваше имя" required>
+    <textarea name="text" placeholder="Ваш комментарий" required></textarea>
+    <button id ="sendBth" type="submit">Отправить</button>
+</form>
+<div id="comments"></div>
+
+<nav>
+    <p><a href="https://www.deepseek.com"
+       target="_blank">Мой любимый сайт</a></p>
+    <p><a href="projects.html">Мои проекты</a></p>
+</nav>
+
+
+<h3>Связаться со мной:</h3>
+<form action="/send" method="post">
+    <label>Имя: <input type="text" name="username"
+                       required></label><br>
+    <label>Email: <input type="email" name="email"
+                         required></label><br>
+    <textarea name="message" rows="5"
+              placeholder="Ваше сообщение"></textarea>
+    <input type="submit" value="Отправить">
+    <button id ="myBtn" >Нажми меня</button>
+    <button id ="counterBtn" >Счётчик кликов</button>
+</form>
+
+<div id = "list">
+    <ul id ="items"></ul>
+</div>
+
+<button id ="loadingBth"
+        hx-get="/fragments/more-items.html"
+        hx-target="#items"
+        hx-swap="beforeend"
+        hx-indicator=".spinner">Загрузить ещё</button>
+
+<div class="spinner" style="display:none;">Загрузка...</div>
+
+<script src = "script.js" ></script>
+</body>
+</html>
+
+
+
+	
